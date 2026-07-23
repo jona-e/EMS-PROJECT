@@ -1,0 +1,10 @@
+{
+  "name": "Triple J & MD IT - HRIS & Payroll System",
+  "description": "Employee management system featuring biometric attendance tracking, Philippine government tax & deduction calculators (SSS, PhilHealth, Pag-IBIG, Loans), and automated payslip generation for Triple J and MD IT Solutions.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
